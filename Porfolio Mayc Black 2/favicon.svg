@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#89AACC"/>
+      <stop offset="100%" stop-color="#4E85BF"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="#0A0A0A"/>
+  <!-- Geometric M — sharp miter joints for a futuristic feel -->
+  <path d="M7 25 L7 7 L16 18 L25 7 L25 25"
+        stroke="url(#g)" stroke-width="2.5"
+        stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Node accent at valley — suggests an AI connection point -->
+  <circle cx="16" cy="18" r="1.8" fill="url(#g)"/>
+</svg>
